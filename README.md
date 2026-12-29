@@ -4,6 +4,7 @@ Visualizing customer shopping trends and promotional impact to drive smarter bus
 
 ![Dashboard Preview](https://github.com)
 
+
 ## Project Overview
 An interactive Microsoft Excel dashboard analyzing **3,900 retail fashion customers** generating **$2,33,081.00** in total revenue, with an **Average Order Value (AOV) of $59.76** and an **Average Rating of 3.75**. The dashboard explores how gender, age group, product categories, seasonal demand, shipping preferences, payment methods, and discount codes influence customer spending and loyalty.
 
