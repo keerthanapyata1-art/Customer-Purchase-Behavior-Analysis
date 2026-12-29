@@ -15,7 +15,7 @@ An interactive Microsoft Excel dashboard analyzing **3,900 retail fashion custom
 * **Top-Performing Category:** **Clothing** leads all categories in total revenue, followed by **Accessories**, while **Outerwear** generates the lowest revenue.
 * **Demographic Revenue Drivers:** **Male shoppers** outspend Female shoppers across every age bracket (**Young**, **Adult**, and **Senior**), with **Adult males** representing the highest-earning segment.
 * **Seasonal Trends:** Revenue peaks in **Fall** and **Spring**, with **Winter** and **Summer** following closely behind.
-* **Discount & Promo Code Impact:** Purchases made **without a discount/promo code** contribute a higher share of total revenue (~$130K+) than discounted orders (~$100K+), indicating strong full-price demand.
+* **Discount & Promo Code Impact:** Purchases made **without a discount/promo code** contribute a higher share of total revenue (around $130K+) than discounted orders (around $100K+), indicating strong full-price demand.
 * **Customer Satisfaction & Ratings:** **Average-rated** products account for **69%** of revenue, while **Excellent-rated** products drive **26%** and **Poor-rated** items make up only **5%**.
 * **Payment & Shipping Preferences:** **PayPal** (17.2%) and **Credit Card** (17.2%) lead payment share evenly, while **Free Shipping** and **Standard Shipping** are the top delivery choices.
 * **Purchase Frequency & Loyalty:** **Every 3 Months** and **Annually** are the most common purchase frequencies, and spending remains consistent across repeat buyers with up to 50 previous purchases.
